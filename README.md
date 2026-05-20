@@ -8,7 +8,7 @@ A modern, responsive web-based Sudoku game featuring a unique 5×5 grid with irr
 
 ## 🎮 Live Demo
 
-[🎯 **PLAY NOW!**](https://maneesh-relanto.github.io/SudokuSandbox/) - No downloads needed, just click and play!
+[🎯 **PLAY NOW!**](https://maneesh-kumar-thakur.github.io/SudokuSandbox/) - No downloads needed, just click and play!
 
 *Note: Enable GitHub Pages in repository settings to activate this link*
 
@@ -47,12 +47,12 @@ A modern, responsive web-based Sudoku game featuring a unique 5×5 grid with irr
 ## 🚀 Quick Start
 
 ### Option 1: Play Online
-Simply open the [live demo](https://maneesh-relanto.github.io/SudokuSandbox/) in your browser and start playing!
+Simply open the [live demo](https://maneesh-kumar-thakur.github.io/SudokuSandbox/) in your browser and start playing!
 
 ### Option 2: Run Locally
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Maneesh-Relanto/SudokuSandbox.git
+   git clone https://github.com/maneesh-kumar-thakur/SudokuSandbox.git
    cd SudokuSandbox
    ```
 
@@ -238,10 +238,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Maneesh Thakur** - [Your Email] - [Your LinkedIn]
 
-Project Link: [https://github.com/Maneesh-Relanto/SudokuSandbox](https://github.com/Maneesh-Relanto/SudokuSandbox)
+Project Link: [https://github.com/maneesh-kumar-thakur/SudokuSandbox](https://github.com/maneesh-kumar-thakur/SudokuSandbox)
 
 ---
 
 ### 🌟 Star this repository if you found it helpful!
 
-Made with ❤️ by [Maneesh Thakur](https://github.com/Maneesh-Relanto)
+Made with ❤️ by [Maneesh Thakur](https://github.com/maneesh-kumar-thakur)
